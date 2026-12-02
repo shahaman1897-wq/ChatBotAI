@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Studio | Your AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <span>AI<span class="brand-highlight">Studio</span></span>
+        </div>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> New Chat
+        </button>
+
+        <div class="sidebar-label">YOUR WORKSPACE</div>
+
+        <div class="sidebar-item active">
+            <span>◈</span> AI Assistant
+        </div>
+
+        <div class="sidebar-label history-label">RECENT ACTIVITY</div>
+
+        <div id="history" class="history-list">
+            <div class="history-empty">Your chats will appear here</div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile-avatar">A</div>
+            <div>
+                <strong>AI Explorer</strong>
+                <small>Personal workspace</small>
+            </div>
+            <span class="online-dot"></span>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="top-label">YOUR PERSONAL AI</span>
+                <h2>AI Assistant</h2>
+            </div>
+
+            <div class="model-badge">
+                <span class="status-dot"></span>
+                GPT OSS 120B
+            </div>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome-screen" id="welcome">
+
+                <div class="ai-orb">
+                    <div class="orb-inner">✦</div>
+                </div>
+
+                <div class="welcome-tag">✧ INTELLIGENCE, REIMAGINED</div>
+
+                <h1>
+                    What can I help<br>
+                    <span>you create today?</span>
+                </h1>
+
+                <p>
+                    Ask anything, explore ideas, solve problems,
+                    and turn your thoughts into something amazing.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion"
+                            data-prompt="Explain Artificial Intelligence in simple words">
+                        <span>✧</span>
+                        <strong>Learn something</strong>
+                        <small>Explore new concepts</small>
+                    </button>
+
+                    <button class="suggestion"
+                            data-prompt="Give me creative ideas for a new project">
+                        <span>◇</span>
+                        <strong>Get creative</strong>
+                        <small>Discover fresh ideas</small>
+                    </button>
+
+                    <button class="suggestion"
+                            data-prompt="Help me write clean Python code">
+                        <span>⌘</span>
+                        <strong>Write code</strong>
+                        <small>Build something useful</small>
+                    </button>
+
+                </div>
+            </div>
+
+            <div id="messages" class="messages"></div>
+
+        </section>
+
+        <footer class="chat-footer">
+
+            <div class="input-wrapper">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Message AI Studio..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendBtn" class="send-button" title="Send message">
+                    ↑
+                </button>
+
+            </div>
+
+            <div class="footer-note">
+                <span>✦</span>
+                AI can make mistakes. Verify important information.
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', path='script.js') }}"></script>
+
+</body>
+</html>

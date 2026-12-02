@@ -1,0 +1,16 @@
+langchain
+langchain
+langchain-openai
+langchain-groq
+langchain-community
+python-dotenv
+
+numpy
+pandas
+
+fastapi
+uvicorn
+
+ipykernel 
+huggingface-hub
+langchain-huggingface
